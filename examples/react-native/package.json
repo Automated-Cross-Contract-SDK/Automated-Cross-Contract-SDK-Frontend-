@@ -19,7 +19,7 @@
     "@soroban-resurrect/sdk": "^0.1.0",
     "@soroban-resurrect/react-hook": "^0.1.0",
     "@stellar/stellar-sdk": "^17.4.0",
-    "@react-native-async-storage/async-storage": "^1.24.0"
+    "@react-native-async-storage/async-storage": "^3.1.1"
   },
   "devDependencies": {
     "@babel/core": "^7.24.0",
