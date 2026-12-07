@@ -14,7 +14,7 @@
     "@stellar/stellar-sdk": "^17.4.0"
   },
   "devDependencies": {
-    "vite": "^8.3.4",
+    "vite": "^8.4.1",
     "typescript": "~6.0.3"
   }
 }
