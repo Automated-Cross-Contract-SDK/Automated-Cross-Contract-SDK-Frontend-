@@ -13,7 +13,7 @@
     "@soroban-resurrect/react-hook": "^0.1.0",
     "@soroban-resurrect/sdk": "^0.1.0",
     "@stellar/stellar-sdk": "^17.4.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   }
