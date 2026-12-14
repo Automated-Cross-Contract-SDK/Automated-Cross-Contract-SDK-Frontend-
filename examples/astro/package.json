@@ -9,7 +9,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/react": "^7.0.1",
+    "@astrojs/react": "^7.1.10",
     "@soroban-resurrect/react-hook": "^0.1.0",
     "@soroban-resurrect/sdk": "^0.1.0",
     "@stellar/stellar-sdk": "^17.4.0",
